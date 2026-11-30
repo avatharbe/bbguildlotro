@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.2.0 (unreleased)
+  - [CHG] The version check reads `contrib/bbguildlotro.json` from this repository on GitHub instead of avathar.be; the file is updated in each release commit
+
 ## 2.1.0 22/09/2026
   - [NEW] Added a full EPV/unit/functional/smoke/integration test suite (#5)
   - [NEW] Seeded specializations for Lord of the Rings Online — a real 27-spec catalog (#6)
