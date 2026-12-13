@@ -1,6 +1,6 @@
 # bbGuild - Lord of the Rings Online
 
-**Current version:** 2.1.0
+**Version:** [![Latest Stable Version](https://img.shields.io/github/v/release/avatharbe/bbguildlotro)](https://github.com/avatharbe/bbguildlotro/releases)
 
 [![Tests](https://github.com/avatharbe/bbguildlotro/actions/workflows/tests.yml/badge.svg)](https://github.com/avatharbe/bbguildlotro/actions/workflows/tests.yml)
 
